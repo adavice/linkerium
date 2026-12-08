@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Linkerium</title>
+    <link rel="icon" type="image/x-icon" href="./favicon.png" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Varela+Round&family=Quicksand:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@6.11.0/css/flag-icons.min.css"
+    />
+
+    <link href="./css/style.css" rel="stylesheet" />
+    <script src="./node_modules/gsap/dist/gsap.min.js"></script>
+    <script src="./node_modules/gsap/dist/ScrollTrigger.min.js"></script>
+    <script src="./js/theme.js"></script>
+    <script src="./js/animations.js"></script>
+  </head>
+  <body>
+    <header class="container-fluid py-3">
+      <div class="container d-flex justify-content-between align-items-center">
+        <img src="./img/logo-dark.svg" alt="Linkerium" class="logo" />
+        <button id="theme-toggle" class="theme-toggle">
+          <i class="bi bi-sun-fill light-icon"></i>
+          <i class="bi bi-moon-fill dark-icon"></i>
+        </button>
+      </div>
+    </header>
+
+    <section class="hero-banner">
+      <div class="hero-content">
+        <h2>
+          We make <span>online entertainment</span>
+          <small>easy and enjoyable.</small>
+        </h2>
+      </div>
+    </section>
+
+    <section class="device-section countries py-5">
+      <div class="container text-center section-heading">
+        <h2>Any Device! Any time!</h2>
+        <h4>
+          Subscribe to our service and have fun on any device at any time!
+        </h4>
+      </div>
+      <div class="container text-center section-heading">
+        <div data-gsap="stagger" class="row g-4 mt-4 justify-content-center">
+          <div class="col-6 col-md-3">
+            <a href="./terms.html" class="country-link">
+              <i
+                class="bi bi-file-earmark-text policy-icon"
+                aria-hidden="true"
+              ></i>
+              <h5>Terms &amp; Conditions</h5>
+            </a>
+          </div>
+          <div class="col-6 col-md-3">
+            <a href="./privacy.html" class="country-link">
+              <i class="bi bi-shield-lock policy-icon" aria-hidden="true"></i>
+              <h5>Privacy Policy</h5>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="advantages py-5">
+      <div
+        class="container text-center section-heading"
+        data-gsap="from-bottom"
+      >
+        <h2>Our Advantages</h2>
+        <h4>Why Choose Us</h4>
+        <h5>
+          We make digital entertainment accessible, convenient, and enjoyable.
+        </h5>
+      </div>
+      <div class="container">
+        <div class="row g-4" data-gsap="stagger">
+          <div class="col-md-4">
+            <div class="advantage-item">
+              <h4>
+                <i class="bi bi-grid-3x3-gap-fill me-2"></i>Wide Selection
+              </h4>
+              <p>
+                Explore a range of digital entertainment services in one
+                convenient place.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="advantage-item">
+              <h4>
+                <i class="bi bi-lightning-charge-fill me-2"></i>Quick &amp; Easy
+              </h4>
+              <p>
+                Get started in just a few simple steps. No complicated processes
+                or unnecessary waiting.
+              </p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="advantage-item">
+              <h4><i class="bi bi-person-heart me-2"></i>Made for You</h4>
+              <p>
+                Enjoy a straightforward online experience designed to fit
+                naturally into your everyday routine.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact">
+      <div class="container">
+        <div class="contact-content" data-gsap="from-bottom">
+          <i class="bi bi-envelope-paper-heart contact-icon"></i>
+          <h5>Want to get in touch?</h5>
+          <p>
+            Write to us at
+            <a href="mailto:support@linkerium.com"> support@linkerium.com </a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="py-4">
+      <div class="container">
+        <div>
+          <img src="./img/logo-dark.svg" alt="Linkerium" class="logo" />
+          <p class="mb-0">© All Rights Reserved. Linkerium.</p>
+        </div>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
