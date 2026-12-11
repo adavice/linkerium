@@ -218,8 +218,7 @@ img.logo {
   }
 }
 
-.countries,
-.contact {
+.countries{
   background-color: var(--background);
   background-image: linear-gradient(var(--grid) 2px, transparent 2px),
     linear-gradient(90deg, var(--grid) 2px, transparent 2px);
@@ -324,7 +323,7 @@ img.logo {
   padding: 120px 0;
 }
 
-.advantages {
+.advantages, .contact  {
   background-color: var(--surface);
   border-top: 4px solid var(--line);
   border-bottom: 4px solid var(--line);
